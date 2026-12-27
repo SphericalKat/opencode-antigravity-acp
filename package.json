@@ -1,0 +1,21 @@
+{
+  "name": "opencode-antigravity-acp",
+  "version": "0.1.0",
+  "description": "OpenCode v2 plugin that wraps Google Antigravity's official unmodified agy acp runtime as a frontend provider, with optional MCP bridging for custom OpenCode tools.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@ai-sdk/provider": "^3.0.0",
+    "@opencode/plugin": "^2.6.5"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.0",
+    "typescript": "^5.8.0"
+  }
+}

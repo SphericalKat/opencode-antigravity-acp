@@ -1,0 +1,13 @@
+{
+  "layers": [
+    "app"
+  ],
+  "packages": {
+    "opencode-antigravity-acp": {
+      "paths": [
+        "."
+      ],
+      "layer": "app"
+    }
+  }
+}
